@@ -6,11 +6,6 @@
   programs.rummage = {
     enable = true;
 
-    preview = {
-      thumbnails = true;
-      pdf = true;
-    };
-
     filePicker.enable = true;
   };
 
