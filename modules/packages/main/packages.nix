@@ -2,6 +2,7 @@
 
 {
   nixpkgs.config.allowUnfree = true;
+  # programs.appimage.enable = true;
 
   nixpkgs.overlays = [
     (final: prev: {
@@ -141,6 +142,7 @@
     sioyek
     kdePackages.partitionmanager
     zapfast
+    # gearlever
     # (zathura.override {
     #   plugins = [
     #     zathuraPkgs.zathura_pdf_mupdf
