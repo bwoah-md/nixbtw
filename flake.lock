@@ -176,19 +176,6 @@
     },
     "nixpkgs_5": {
       "locked": {
-        "lastModified": 1794042290,
-        "narHash": "sha256-VZ8WvA9m3XN36juXyg/GwbDRU2OezOHJlXpJCXkccv0=",
-        "rev": "f4a03c008967841f2a0b3cb7c436fc6fc31671f6",
-        "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/unstable/nixos-26.11pre1113206.f4a03c008967/nixexprs.tar.zst"
-      },
-      "original": {
-        "type": "tarball",
-        "url": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst"
-      }
-    },
-    "nixpkgs_6": {
-      "locked": {
         "lastModified": 1790822859,
         "narHash": "sha256-69xHQhAeMAD2wDXO7T2pcOZIF9Sga2W+JkmY2a11Ops=",
         "owner": "NixOS",
@@ -203,23 +190,7 @@
         "type": "github"
       }
     },
-    "nixpkgs_7": {
-      "locked": {
-        "lastModified": 1791956154,
-        "narHash": "sha256-jBYGPi4udQ9uo4KQp9m2J0546nJVQitG15gvZSaVVAs=",
-        "owner": "NixOS",
-        "repo": "nixpkgs",
-        "rev": "55bfb4d7437bd4e09ab7cba58a43bd68eb310044",
-        "type": "github"
-      },
-      "original": {
-        "owner": "NixOS",
-        "ref": "nixos-unstable",
-        "repo": "nixpkgs",
-        "type": "github"
-      }
-    },
-    "nixpkgs_8": {
+    "nixpkgs_6": {
       "locked": {
         "lastModified": 1795761588,
         "narHash": "sha256-ezVcMHqgm9JpcUJTp2LqhdBJ52vlvU2Xkl9SobPzJFk=",
@@ -275,29 +246,9 @@
         "nixpkgs": "nixpkgs_3",
         "noctalia": "noctalia",
         "rayburst-nixpkgs": "rayburst-nixpkgs",
-        "rummage": "rummage",
         "sonora": "sonora",
-        "strata": "strata",
         "umbriel": "umbriel",
         "winapps": "winapps"
-      }
-    },
-    "rummage": {
-      "inputs": {
-        "nixpkgs": "nixpkgs_5"
-      },
-      "locked": {
-        "lastModified": 1795970316,
-        "narHash": "sha256-izwUocW8bdgF+aOSNJXlDZ3wdhV76UpnOgyRtl2iHTI=",
-        "owner": "barrulus",
-        "repo": "rummage",
-        "rev": "710349f1ca7e0108856d81b95b3aa51c001839ee",
-        "type": "github"
-      },
-      "original": {
-        "owner": "barrulus",
-        "repo": "rummage",
-        "type": "github"
       }
     },
     "rust-overlay": {
@@ -324,7 +275,7 @@
     "sonora": {
       "inputs": {
         "crane": "crane",
-        "nixpkgs": "nixpkgs_6",
+        "nixpkgs": "nixpkgs_5",
         "rust-overlay": "rust-overlay"
       },
       "locked": {
@@ -339,24 +290,6 @@
         "owner": "sonorahq",
         "ref": "stable",
         "repo": "sonora",
-        "type": "github"
-      }
-    },
-    "strata": {
-      "inputs": {
-        "nixpkgs": "nixpkgs_7"
-      },
-      "locked": {
-        "lastModified": 1795541479,
-        "narHash": "sha256-V5FcVvY099hyylEcTWkPckslHhXsYIJLfgh3zlO+dGY=",
-        "owner": "lgse",
-        "repo": "strata",
-        "rev": "ed544cf3bbb3968299ed8223148a65823739d48f",
-        "type": "github"
-      },
-      "original": {
-        "owner": "lgse",
-        "repo": "strata",
         "type": "github"
       }
     },
@@ -377,7 +310,7 @@
     },
     "umbriel": {
       "inputs": {
-        "nixpkgs": "nixpkgs_8",
+        "nixpkgs": "nixpkgs_6",
         "xdg-desktop-portal-umbriel": "xdg-desktop-portal-umbriel"
       },
       "locked": {

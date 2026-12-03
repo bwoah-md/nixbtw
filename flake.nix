@@ -26,12 +26,6 @@
     # ────── Rayburst Download Manager ──────
     rayburst-nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
 
-    # ────── Strata - File Manager ──────
-    strata.url = "github:lgse/strata";
-
-    # ────── Rummage - File Manager ──────
-    rummage.url = "github:barrulus/rummage";
-
     # ────── Luciole - File Manager ──────
     luciole.url = "github:noctalia-dev/luciole/cachix";
 
@@ -96,7 +90,6 @@
           inputs.noctalia.nixosModules.default
           inputs.umbriel.nixosModules.default
           inputs.helium-flake.nixosModules.default
-          inputs.rummage.nixosModules.default
         ];
       };
 

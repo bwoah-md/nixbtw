@@ -4,8 +4,6 @@
   # default --- File Explorer
   xdg.mime.defaultApplications."inode/directory" = [
     "dev.noctalia.luciole.desktop"
-    "rummage.desktop"
-    "io.github.lgse.Strata.desktop"
   ];
 
   # default --- Fonts
