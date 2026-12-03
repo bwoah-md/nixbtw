@@ -117,6 +117,7 @@
     krita
     krita-plugin-gmic
     kdePackages.kdenlive
+    kdePackages.okular
 
     # ─────────────────────────────────────────────────
     # Communication
