@@ -69,7 +69,7 @@
       nixrebuild = "nh os switch -H nix --json";
       nixclean = "nh clean all";
       nixflake = "nix flake update nixpkgs noctalia helium-flake winapps umbriel luciole sonora --flake ~/.config/nixos";
-      nixcachix = "nix flake update cressida luciole rayburst-nixpkgs --flake ~/.config/nixos";
+      nixcachix = "nix flake update cressida rayburst-nixpkgs --flake ~/.config/nixos";
 
       # Dotfiles
       dot = "cd ~/.dotfiles";
